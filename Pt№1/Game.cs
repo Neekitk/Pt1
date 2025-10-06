@@ -17,13 +17,13 @@ namespace Games
         public Player OpponentOf(Player player) => player == Player1 ? Player2 : Player1;
         public void Start()
         {
-            Console.WriteLine("Начало игры");
+            Console.WriteLine("=== Начало игры! ===");
             for (int i = 0; i < 3; i++)
             {
                 Player1.DrawCard();
                 Player2.DrawCard();
             }
-            Console.WriteLine("Конец игры");
+            Console.WriteLine("=== Конец демонстрации ===");
         }
     }
 }
