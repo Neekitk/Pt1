@@ -1,5 +1,7 @@
 ﻿using System;
 using Interfaces;
+using Players;
+using Games;
 
 namespace Cards
 {
